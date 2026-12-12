@@ -1,0 +1,12 @@
+-- VentureIQ AI demo data
+--
+-- Profiles can no longer be inserted directly: every public.users row must
+-- belong to a real Supabase Auth account (auth_id is required), and it is
+-- created automatically by the on_auth_user_created trigger.
+--
+-- To create demo/faculty accounts:
+--   Supabase Dashboard > Authentication > Users > Add user > Create new user
+--   (tick "Auto Confirm User"). Each new account starts with 500 AI credits.
+--
+-- Demo reports are then created by signing in and running an analysis.
+SELECT 'No seed rows: create demo users in Supabase Authentication.' AS note;
